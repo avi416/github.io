@@ -227,3 +227,4 @@ video.unrulymedia.com, 144138083, RESELLER
 video.unrulymedia.com, 947824792, RESELLER
 video.unrulymedia.com, 201313863, RESELLER
 zetaglobal.net, 525, RESELLER
+smaato.com, 1100059345, RESELLER, 07bcf65f187117b4
